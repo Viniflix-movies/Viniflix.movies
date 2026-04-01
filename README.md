@@ -1,2 +1,0 @@
-# Viniflix.movies
-Viniflix 
